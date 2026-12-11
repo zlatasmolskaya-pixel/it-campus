@@ -41,6 +41,7 @@ html { scroll-behavior: smooth; }
 .content-panel { background: var(--bs-body-bg); border: 1px solid var(--bs-border-color); border-radius: .75rem; padding: 1.5rem; }
 .steps { padding-left: 1.25rem; }
 .steps li + li { margin-top: 1rem; }
+#resetFilters { min-height: 44px; }
 .skip-link { position: absolute; top: -6rem; left: 1rem; padding: .75rem; z-index: 1100; background: var(--bs-body-bg); color: var(--bs-body-color); }
 .skip-link:focus { top: .5rem; }
 :focus-visible { outline: 3px solid #fd7e14; outline-offset: 3px; }

@@ -80,7 +80,10 @@
           <button class="btn btn-outline-primary" type="button" data-filter="design" aria-pressed="false">Веб-дизайн</button>
           <button class="btn btn-outline-primary" type="button" data-filter="meetup" aria-pressed="false">Встречи</button>
         </div>
-        <p id="counter" role="status" aria-live="polite">Показано: 6 из 6</p>
+        <div class="d-flex flex-wrap align-items-center gap-3 mb-3">
+          <p id="counter" class="mb-0" role="status" aria-live="polite">Показано: 6 из 6</p>
+          <button class="btn btn-outline-secondary btn-sm" id="resetFilters" type="button">Сбросить поиск и фильтры</button>
+        </div>
         <p id="emptyMessage" hidden>Ничего не найдено. Очистите поиск или выберите другую категорию.</p>
         <div class="row g-3">
 

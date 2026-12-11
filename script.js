@@ -66,6 +66,20 @@ if (search) {
       filterEvents();
     });
   });
+  const resetButton = document.getElementById("resetFilters");
+  if (resetButton) {
+    resetButton.addEventListener("click", function () {
+      search.value = "";
+      category = "all";
+      filters.forEach(function (item) {
+        const selected = item.dataset.filter === "all";
+        item.classList.toggle("active", selected);
+        item.setAttribute("aria-pressed", String(selected));
+      });
+      filterEvents();
+      search.focus();
+    });
+  }
   filterEvents();
 }
 
